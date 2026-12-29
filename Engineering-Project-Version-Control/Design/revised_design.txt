@@ -1,0 +1,22 @@
+MECHANICAL SHAFT DESIGN
+
+VERSION: 3.0
+
+MATERIAL: Mild Steel
+
+DIAMETER: 30 mm
+
+LENGTH: 500 mm
+
+DESIGN STATUS: EXPERIMENTAL
+
+DESCRIPTION:
+
+An alternative shaft diameter of 30 mm
+is being evaluated as an experimental design.
+
+This revision is maintained in the
+design-improvement Git branch.
+
+The previous approved design uses
+a diameter of 25 mm.

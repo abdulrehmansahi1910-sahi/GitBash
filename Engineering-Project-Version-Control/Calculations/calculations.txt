@@ -1,0 +1,31 @@
+MECHANICAL SHAFT DESIGN - CALCULATIONS
+
+GIVEN DATA:
+
+Shaft Diameter = 20 mm
+Shaft Length = 500 mm
+
+CALCULATION: CROSS-SECTIONAL AREA
+
+Formula:
+
+A = pi * d^2 / 4
+
+Substitution:
+
+A = 3.14159 * 20^2 / 4
+
+Result:
+
+A = 314.159 mm^2
+
+CONCLUSION:
+
+The cross-sectional area of the shaft
+is 314.159 square millimeters.:wq
+nano Calculations/material_data.csv
+Material,Density_kg_m3,Young_Modulus_GPa
+Mild Steel,7850,200
+Aluminium,2700,69
+Copper,8960,110
+

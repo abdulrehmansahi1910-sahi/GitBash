@@ -1,0 +1,17 @@
+MECHANICAL SHAFT DESIGN
+
+VERSION: 1.0
+
+MATERIAL: Mild Steel
+
+DIAMETER: 20 mm
+
+LENGTH: 500 mm
+
+DESIGN STATUS: INITIAL
+
+DESCRIPTION:
+
+This is the initial mechanical shaft design.
+It will serve as the baseline for future
+engineering modifications.
